@@ -35,6 +35,7 @@
 
 - [Mixxx](https://github.com/mixxxdj/mixxx) - Free DJ for GNU/Linux, Windows, and macOS
 - [PiDeck](https://pideck.com/) - Putting embedded GNU/Linux and open source DVS into turntables
+- [Tap Tempo BPM Counter](https://z-ax.com/bpmcounter/tap-tempo/) - Free browser tap tempo tool to find the BPM of any track by tapping a key or the screen, with half-time and double-time values
 
 ### Synthesizer
 
