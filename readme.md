@@ -33,6 +33,7 @@
 
 ### DJ
 
+- [Liaison](https://liaisondj.app/en/) - Widget for Mac and Windows that reads the playing deck (Serato, Traktor, VirtualDJ, rekordbox) and suggests tracks from your own library that mix with it. Paid, free trial
 - [Mixxx](https://github.com/mixxxdj/mixxx) - Free DJ for GNU/Linux, Windows, and macOS
 - [PiDeck](https://pideck.com/) - Putting embedded GNU/Linux and open source DVS into turntables
 
