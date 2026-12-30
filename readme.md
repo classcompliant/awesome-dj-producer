@@ -35,6 +35,7 @@
 
 - [Mixxx](https://github.com/mixxxdj/mixxx) - Free DJ for GNU/Linux, Windows, and macOS
 - [PiDeck](https://pideck.com/) - Putting embedded GNU/Linux and open source DVS into turntables
+- [CrateParcel Checker](https://github.com/fengmang06-boop/crateparcel-checker) - Free offline browser tool to check file paths and estimate drive space for selected rekordbox playlists.
 
 ### Synthesizer
 
